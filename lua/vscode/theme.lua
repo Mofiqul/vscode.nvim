@@ -712,6 +712,14 @@ theme.set_highlights = function(opts)
     hl(0, 'DashboardKey', { fg = is_dark and c.d_white_10 or c.l_gray_10, bg = 'NONE' })
     hl(0, 'DashboardFooter', { fg = is_dark and c.d_blue_60 or c.l_blue_30, bg = 'NONE', italic = true })
 
+    -- Snacks.Dashboard
+    hl(0, 'SnacksDashboardHeader', { fg = c.vscBlue, bg = 'NONE' })
+    hl(0, 'SnacksDashboardDesc', { fg = c.vscYellow, bg = 'NONE' })
+    hl(0, 'SnacksDashboardIcon', { fg = c.vscYellowOrange, bg = 'NONE' })
+    hl(0, 'SnacksDashboardKey', { fg = c.vscPink, bg = 'NONE' })
+    hl(0, 'SnacksDashboardFooter', { fg = c.vscBlue, bg = 'NONE', italic = true })
+    hl(0, 'SnacksDashboardSpecial', { fg = c.vscYellowOrange, bg = 'NONE', italic = true })
+
     -- Illuminate
     hl(0, 'illuminatedWord', { bg = is_dark and c.d_gray_30 or c.l_blue_140 })
     hl(0, 'illuminatedCurWord', { bg = is_dark and c.d_gray_30 or c.l_blue_140 })
