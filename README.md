@@ -219,6 +219,7 @@ palettes regardless of `background`, so pick the one you need: `vim.o.background
 ## 🍭 Extra folder
 
 - [Alacritty](https://github.com/alacritty/alacritty) color scheme
+- [Dunst](https://dunst-project.org/) color scheme
 - [Foot](https://codeberg.org/dnkl/foot) color scheme
 - [fzf](https://junegunn.github.io/fzf/) color scheme
 - [galaxyline.nvim](https://github.com/glepnir/galaxyline.nvim) theme
@@ -230,6 +231,7 @@ palettes regardless of `background`, so pick the one you need: `vim.o.background
 - [Windows Terminal](https://github.com/microsoft/terminal) color scheme
 - [Xresources](https://wiki.debian.org/Xresources) color scheme
 - [zathura](https://pwmt.org/projects/zathura/) color scheme
+- [Zellij](https://zellij.dev/) color scheme
 
 ## Something is broken but I know how to fix it!
 
