@@ -64,8 +64,10 @@
 @markup.list.checked, bg=#1F1F1F, bold=true, fg=#D7BA7D
 @markup.list.unchecked, bg=#1F1F1F, bold=true, fg=#D7BA7D
 @markup.raw, fg=#D4D4D4
+@markup.raw.block.vimdoc, fg=#CE9178
 @markup.raw.markdown, fg=#CE9178
 @markup.raw.markdown_inline, fg=#CE9178
+@markup.raw.vimdoc, fg=#CE9178
 @markup.strikethrough, fg=#D4D4D4, strikethrough=true
 @markup.strong, bold=true, fg=#569CD6
 @markup.underline, fg=#D7BA7D, underline=true
@@ -88,6 +90,7 @@
 @string.escape, bold=true, fg=#D7BA7D
 @string.regex, fg=#CE9178
 @string.regexp, fg=#CE9178
+@string.special.vimdoc, fg=#CE9178
 @structure, fg=#9CDCFE
 @tag, fg=#569CD6
 @tag.attribute, fg=#9CDCFE
