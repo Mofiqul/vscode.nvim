@@ -1,24 +1,24 @@
 [colors]
 alpha=1.00
-foreground=d4d4d4
+foreground=cccccc
 background=1f1f1f
 
 ## Normal/regular colors (color palette 0-7)
- regular0=1f1f1f  # black
- regular1=f44747  # red
- regular2=607b4e  # green
- regular3=dcdcaa  # yellow
- regular4=569cd6  # blue
- regular5=c678dd  # magenta
- regular6=56b6c2  # cyan
- regular7=d4d4d4  # white
+ regular0=000000  # black
+ regular1=cd3131  # red
+ regular2=0dbc79  # green
+ regular3=e5e510  # yellow
+ regular4=2472c8  # blue
+ regular5=bc3fbc  # magenta
+ regular6=11a8cd  # cyan
+ regular7=e5e5e5  # white
 
 ## Bright colors (color palette 8-15)
- bright0=808080   # bright black
- bright1=f44747   # bright red
- bright2=607b4e   # bright green
- bright3=dcdcaa   # bright yellow
- bright4=569cd6   # bright blue
- bright5=c678dd   # bright magenta
- bright6=56b6c2   # bright cyan
- bright7=d4d4d4   # bright white
+ bright0=666666   # bright black
+ bright1=f14c4c   # bright red
+ bright2=23d18b   # bright green
+ bright3=f5f543   # bright yellow
+ bright4=3b8eea   # bright blue
+ bright5=d670d6   # bright magenta
+ bright6=29b8db   # bright cyan
+ bright7=e5e5e5   # bright white

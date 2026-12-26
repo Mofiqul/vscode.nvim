@@ -4,22 +4,22 @@
 
 # set Linux console colors
 if [ "$TERM" = "linux" ]; then
-  printf "\033]P0%s" "ffffff"
-  printf "\033]P1%s" "c72e0f"
-  printf "\033]P2%s" "008000"
-  printf "\033]P3%s" "795e25"
-  printf "\033]P4%s" "007acc"
-  printf "\033]P5%s" "af00db"
-  printf "\033]P6%s" "56b6c2"
-  printf "\033]P7%s" "000000"
-  printf "\033]P8%s" "808080"
-  printf "\033]P9%s" "c72e0f"
-  printf "\033]PA%s" "008000"
-  printf "\033]PB%s" "795e25"
-  printf "\033]PC%s" "007acc"
-  printf "\033]PD%s" "af00db"
-  printf "\033]PE%s" "56b6c2"
-  printf "\033]PF%s" "000000"
+  printf "\033]P0%s" "000000"
+  printf "\033]P1%s" "cd3131"
+  printf "\033]P2%s" "107c10"
+  printf "\033]P3%s" "949800"
+  printf "\033]P4%s" "0451a5"
+  printf "\033]P5%s" "bc05bc"
+  printf "\033]P6%s" "0598bc"
+  printf "\033]P7%s" "555555"
+  printf "\033]P8%s" "666666"
+  printf "\033]P9%s" "f14c4c"
+  printf "\033]PA%s" "14ce14"
+  printf "\033]PB%s" "b5ba00"
+  printf "\033]PC%s" "3b8eea"
+  printf "\033]PD%s" "d670d6"
+  printf "\033]PE%s" "29b8db"
+  printf "\033]PF%s" "a5a5a5"
 fi
 
 # .logout, .bash_logout, .zlogout:

@@ -34,7 +34,7 @@ Install via package manager
 
 ```lua
 -- Packer:
-use 'Mofiqul/vscode.nvim'
+use "Mofiqul/vscode.nvim"
 ```
 
 ```vim
@@ -71,14 +71,14 @@ achieve this and most popular themes are doing the same thing.
 ```lua
 -- Lua:
 -- For dark theme (neovim's default)
-vim.o.background = 'dark'
+vim.o.background = "dark"
 -- For light theme
-vim.o.background = 'light'
+vim.o.background = "light"
 
-local c = require('vscode.colors').get_colors()
-require('vscode').setup({
+local c = require("vscode.colors").get_colors()
+require("vscode").setup({
     -- Alternatively set style in setup
-    -- style = 'light'
+    -- style = "light"
 
     -- Enable transparent background
     transparent = true,
@@ -101,17 +101,17 @@ require('vscode').setup({
     -- Override palette colors (see ./lua/vscode/colors.lua and "Palette" below).
     -- This replaces every use of that palette color, not one highlight group.
     color_overrides = {
-        d_gray_70 = '#FFFFFF', -- dark theme line numbers, fold column, borders, ...
+        d_gray_16000 = "#FFFFFF", -- dark theme line numbers, ...
     },
 
     -- Override highlight groups (see ./lua/vscode/theme.lua)
     group_overrides = {
         -- this supports the same val table as vim.api.nvim_set_hl
         -- use colors from this colorscheme by requiring vscode.colors!
-        Cursor = { fg=c.d_blue_20, bg=c.d_green_70, bold=true },
+        Cursor = { fg=c.d_blue_2000, bg=c.d_green_7000, bold=true },
     }
 })
--- require('vscode').load()
+-- require("vscode").load()
 
 -- load the theme without affecting devicon colors.
 vim.cmd.colorscheme "vscode"
@@ -120,10 +120,10 @@ vim.cmd.colorscheme "vscode"
 If you are using [`lualine`](https://github.com/hoob3rt/lualine.nvim), you can also enable the provided theme:
 
 ```lua
-require('lualine').setup({
+require("lualine").setup({
     options = {
         -- ...
-        theme = 'vscode',
+        theme = "vscode",
         -- ...
     },
 })
@@ -200,10 +200,11 @@ Every color in [`lua/vscode/colors.lua`](./lua/vscode/colors.lua) is named `<the
 
 - **theme**: `d_` for the dark theme, `l_` for the light theme
 - **family**: one of `black`, `white`, `gray`, `red`, `brown`, `orange`, `yellow`, `green`, `blue`, `purple`, `pink`
-- **rank**: `10`, `20`, `30`, … from darkest to lightest within that family
+- **rank**: `1000`, `2000`, `3000`, … from darkest to lightest within that family. Ranks may have gaps: a
+  color added later gets a free number between its neighbors (e.g. `1500`), so existing names never change.
 
-For example `d_blue_60` is the keyword blue of the dark theme. `require('vscode.colors').get_colors()` returns both
-palettes regardless of `background`, so pick the one you need: `vim.o.background == 'dark' and c.d_blue_60 or c.l_blue_30`.
+For example `d_blue_10000` is the keyword blue of the dark theme. `require("vscode.colors").get_colors()` returns both
+palettes regardless of `background`, so pick the one you need: `vim.o.background == "dark" and c.d_blue_10000 or c.l_blue_4000`.
 
 > [!WARNING]
 > Older versions used semantic names such as `vscBack` or `vscLineNumber`. Those keys no longer exist; `color_overrides`
@@ -212,8 +213,8 @@ palettes regardless of `background`, so pick the one you need: `vim.o.background
 ## Switching theme
 
 ```vim
-:lua require('vscode').load('light')
-:lua require('vscode').load('dark')
+:lua require("vscode").load("light")
+:lua require("vscode").load("dark")
 ```
 
 ## 🍭 Extra folder
@@ -248,6 +249,14 @@ it in your PR:
 ```sh
 nvim --headless --clean --cmd "set rtp+=$PWD" -l tests/snapshot.lua dark >tests/snapshots/dark.txt
 nvim --headless --clean --cmd "set rtp+=$PWD" -l tests/snapshot.lua light >tests/snapshots/light.txt
+```
+
+If you added palette colors, also regenerate the palette snapshot. Give a new color a free rank between its
+neighbors (e.g. `d_gray_1500`) instead of renumbering: users refer to palette keys in their config, and the tests
+fail when an existing key is removed or changes value.
+
+```sh
+nvim --headless --clean --cmd "set rtp+=$PWD" -l tests/palette.lua >tests/snapshots/palette.txt
 ```
 
 The snapshots in `tests/snapshots/` list every highlight group the theme defines
