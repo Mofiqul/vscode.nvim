@@ -1,13 +1,13 @@
 # vscode light zathura colorscheme
 
 set default-bg                  "#ffffff"
-set default-fg                  "#1f1f1f"
+set default-fg                  "#3b3b3b"
 
 set statusbar-bg                "#ffffff"
 set statusbar-fg                "#808080"
 
 set inputbar-bg                 "#ffffff"
-set inputbar-fg                 "#000000"
+set inputbar-fg                 "#3b3b3b"
 
 set notification-error-bg       "#ffffff"
 set notification-error-fg       "#c72e0f"
@@ -21,19 +21,19 @@ set highlight-active-color      "rgba(215,186,125,0.5)"
 set highlight-fg                "#c72e0f"
 
 set completion-highlight-bg     "#56b6c2"
-set completion-highlight-fg     "#000000"
+set completion-highlight-fg     "#3b3b3b"
 
 set completion-bg               "#ffffff"
-set completion-fg               "#000000"
+set completion-fg               "#3b3b3b"
 
 set notification-bg             "#ffffff"
-set notification-fg             "#000000"
+set notification-fg             "#3b3b3b"
 
 set recolor-lightcolor          "#ffffff"
-set recolor-darkcolor           "#1f1f1f"
+set recolor-darkcolor           "#3b3b3b"
 
 set index-bg                    "#ffffff"
-set index-fg                    "#000000"
+set index-fg                    "#3b3b3b"
 
-set index-active-fg             "#000000"
+set index-active-fg             "#3b3b3b"
 set index-active-bg             "#56b6c2"
