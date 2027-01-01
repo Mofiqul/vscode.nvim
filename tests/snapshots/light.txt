@@ -112,7 +112,7 @@
 @type.builtin.tsx, fg=#16825D
 @type.builtin.typescript, fg=#16825D
 @type.qualifier, fg=#0000FF
-@variable, fg=#343434
+@variable, fg=#001080
 @variable.builtin, fg=#0000FF
 @variable.member, fg=#001080
 @variable.parameter, fg=#001080
